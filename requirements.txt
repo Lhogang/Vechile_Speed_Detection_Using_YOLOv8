@@ -1,0 +1,19 @@
+# Core YOLOv8 (includes PyTorch + Ultralytics)
+ultralytics>=8.0.100
+
+# Video + image processing
+opencv-python>=4.7.0
+numpy>=1.23
+scipy>=1.10
+
+# Configuration + data handling
+pyyaml>=6.0
+pandas>=1.4
+tqdm
+
+# Frontend (Streamlit web UI)
+streamlit>=1.20
+streamlit-drawable-canvas
+
+# Optional but recommended: ensure plotting & visualization tools
+matplotlib>=3.7

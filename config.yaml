@@ -1,0 +1,15 @@
+classes_to_track:
+- 2
+- 3
+- 5
+- 7
+detection_confidence: 1.0
+fps: 30
+meters_per_pixel: 0.02
+model: yolov8n.pt
+output_dir: output
+tracker:
+  iou_threshold: 0.3
+  max_age: 30
+  min_hits: 3
+video_path: sample_videos\clip1.mp4

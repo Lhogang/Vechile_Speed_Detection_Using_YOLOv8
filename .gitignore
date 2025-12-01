@@ -1,0 +1,6 @@
+sample_videos
+output_videos
+yolov8m.pt
+yolov8n.pt
+.venv
+.vscode
